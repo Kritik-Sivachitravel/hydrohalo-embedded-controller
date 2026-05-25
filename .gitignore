@@ -1,0 +1,14 @@
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.idea/
+.cache/
+build/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+.DS_Store
