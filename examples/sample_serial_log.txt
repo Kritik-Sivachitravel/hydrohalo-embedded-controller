@@ -1,0 +1,44 @@
+==========================================
+HydroHalo Embedded Controller v0.1.0
+==========================================
+[    24 ms] SYSTEM_BOOT
+[    24 ms] STATE_BOOT
+[    24 ms] STATE_IDLE
+Type 'help' for the command list.
+> status
+Firmware: 0.1.0 | State: IDLE | Cycles OK: 0 | Cycles FAIL: 0 | LastFault: NONE
+> start
+Cycle started.
+[  3214 ms] CYCLE_STARTED
+[  3214 ms] STATE_DRYING
+[  8215 ms] STATE_SANITIZING
+[ 14215 ms] CYCLE_COMPLETE
+[ 15717 ms] STATE_IDLE
+> status
+Firmware: 0.1.0 | State: IDLE | Cycles OK: 1 | Cycles FAIL: 0 | LastFault: NONE
+> start
+Cycle started.
+[ 30144 ms] CYCLE_STARTED
+[ 30144 ms] STATE_DRYING
+> stop
+Cycle aborted.
+[ 31807 ms] CYCLE_ABORTED
+[ 31807 ms] STATE_ERROR
+> status
+Firmware: 0.1.0 | State: ERROR | Cycles OK: 1 | Cycles FAIL: 1 | LastFault: UNKNOWN_FAULT
+> reset
+Reset.
+[ 33500 ms] RESET
+[ 33500 ms] STATE_IDLE
+> maintenance
+Maintenance mode entered.
+[ 36100 ms] STATE_MAINTENANCE
+> test fan
+Pump pulsed (manual stop with 'alloff').
+> alloff
+All actuators off.
+> test uv
+UV test disabled in CLI for safety; use a wired safety switch.
+> exit_maintenance
+Maintenance mode exited.
+[ 40050 ms] STATE_IDLE
